@@ -1,0 +1,13 @@
+# 生成的数据（运行 src/generate_data.py 重新生成）
+/data/
+
+# 草稿 notebook（内容已拆分到 02–06）
+notebooks/huatai.ipynb
+notebooks/huatai_全部模块.ipynb
+
+# 环境与缓存
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+~$*

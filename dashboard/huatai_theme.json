@@ -1,0 +1,16 @@
+{
+  "name": "新客增长质量看板",
+  "dataColors": ["#0B3D91", "#8FB3DE", "#2F6EBA", "#D9822B", "#6B7689", "#E3ECF8"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2640",
+  "tableAccent": "#0B3D91",
+  "good": "#2F6EBA",
+  "neutral": "#6B7689",
+  "bad": "#D9822B",
+  "textClasses": {
+    "title": { "fontFace": "Microsoft YaHei", "fontSize": 12, "color": "#1B2640" },
+    "label": { "fontFace": "Microsoft YaHei", "fontSize": 10, "color": "#4A5568" },
+    "callout": { "fontFace": "Microsoft YaHei", "fontSize": 28, "color": "#0B3D91" },
+    "header": { "fontFace": "Microsoft YaHei", "fontSize": 12, "color": "#1B2640" }
+  }
+}
